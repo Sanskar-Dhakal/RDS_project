@@ -1,0 +1,53 @@
+{
+  "_comment": "Use this file to manually define chunks for a document. Upload via POST /upload-json on the backend.",
+  "document_name": "My Document Title",
+  "filename": "my_document.pdf",
+  "description": "Optional: describe what this document is about",
+  "chunks": [
+    {
+      "section_title": "Introduction",
+      "page_number": 1,
+      "content": "Paste or type the full text of this section here. This becomes the text that gets embedded and searched by the AI.",
+      "has_table": false,
+      "table_html": "",
+      "image_notes": "Optional: describe any images in this section (e.g. 'Figure 1: Architecture diagram')",
+      "notes": "Optional extra notes about this chunk"
+    },
+    {
+      "section_title": "Background and Literature Review",
+      "page_number": 2,
+      "content": "Full text of the second section. Each entry in 'chunks' becomes one card in the sidebar.",
+      "has_table": false,
+      "table_html": "",
+      "image_notes": "",
+      "notes": ""
+    },
+    {
+      "section_title": "Methodology",
+      "page_number": 3,
+      "content": "Full text of the methodology section.",
+      "has_table": true,
+      "table_html": "<table><tr><th>Step</th><th>Description</th></tr><tr><td>1</td><td>Data collection</td></tr></table>",
+      "image_notes": "Figure 2: Data pipeline flow diagram",
+      "notes": "This section contains both a table and a figure"
+    },
+    {
+      "section_title": "Results",
+      "page_number": 4,
+      "content": "Description of the results.",
+      "has_table": true,
+      "table_html": "<table><tr><th>Metric</th><th>Score</th></tr><tr><td>Accuracy</td><td>95%</td></tr></table>",
+      "image_notes": "",
+      "notes": ""
+    },
+    {
+      "section_title": "Conclusion",
+      "page_number": 5,
+      "content": "The conclusion of the document.",
+      "has_table": false,
+      "table_html": "",
+      "image_notes": "",
+      "notes": ""
+    }
+  ]
+}

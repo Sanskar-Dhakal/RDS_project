@@ -1,0 +1,41 @@
+# Web framework
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+
+# MongoDB
+pymongo>=4.7.0
+motor>=3.3.0          # optional: async MongoDB driver
+
+# Auth
+python-jose[cryptography]>=3.3.0
+bcrypt>=4.1.2
+passlib[bcrypt]>=1.7.4
+
+# AI / RAG  (openai package used as OpenRouter-compatible client via langchain-openai)
+openai>=1.30.0
+langchain>=0.2.0
+langchain-openai>=0.1.0
+langchain-community>=0.2.0
+
+# Vector store
+qdrant-client>=1.9.0
+langchain-qdrant>=0.1.0
+fastembed>=0.3.0
+
+# Document parsing
+unstructured[pdf,docx]>=0.13.0
+python-docx>=1.1.0
+pdfminer.six>=20221105
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.7.0
+python-multipart>=0.0.9
+httpx>=0.27.0
+
+# OCR for image text extraction
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# Retry logic
+tenacity>=8.2.0
